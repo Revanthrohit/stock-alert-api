@@ -1,7 +1,9 @@
 package org.example.stockalertapi.service;
 
 import org.example.stockalertapi.entity.Holding;
+
 import org.example.stockalertapi.repository.HoldingRepository;
+
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -34,9 +36,6 @@ public class HoldingService {
 
         Holding existingHolding = holdingRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Holding not found"));
-
-
-
         throw new RuntimeException("Holding not found");
     }
 
